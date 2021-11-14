@@ -18,7 +18,7 @@ Administrador (Humano)
 3.	El administrador modifica mesas existentes
 4.	El administrador elimina mesas existentes
 
-<img src="https://i.ibb.co/9Nr0MPn/CU-1.jpg" alt="CU - 1" border="0">
+<img src="https://i.ibb.co/9Nr0MPn/CU-1.jpg" alt="CU - 1" border="1">
 
 
 ## Caso de uso #2 – CU2
@@ -42,7 +42,7 @@ Administrador (Humano)
 4.	El administrador elimina productos existentes
 5.	El administrador puede modificar imágenes de productos
 
-<img src="https://i.ibb.co/2vqLTgB/CU-2.jpg" alt="CU - 2" border="0">
+<img src="https://i.ibb.co/2vqLTgB/CU-2.jpg" alt="CU - 2" border="1">
 
 
 ## Caso de uso #3 – CU3
@@ -67,5 +67,25 @@ Cliente (Humano)
 5.	El cliente consulta el pedido
 6.	El cliente cancela el pedido
 
+<img src="https://i.ibb.co/f4J2hth/CU-3.jpg" alt="CU - 3" border="1">
 
-<img src="https://i.ibb.co/f4J2hth/CU-3.jpg" alt="CU - 3" border="0">
+
+## Caso de uso #4 – CU4
+### Autor
+Carlos Daniel Ángel Castaño
+### Propósito
+Describir el proceso administración de pedidos
+### Prioridad
+Alta
+### Precondiciones
+Pedidos previamente creados
+### Post condiciones
+Despachar pedidos
+### Actores
+Cocinero (Humano)
+
+### Flujo de Eventos
+1.	El cocinero podrá consultar los pedidos realizador
+2.	El cocinero despachara pedidos pendientes
+
+<img src="https://i.ibb.co/txvnD2y/CU-4.jpg" alt="CU - 4" border="1">
