@@ -70,9 +70,20 @@ La reputación de cualquier organización debe ser implacable. Es la carta de pr
 
 ## 3.2 Resumen de la parte interesada:
 
-* -Propietarios del negocio: Generar un impacto positivo en el mercado, distinguiéndose entre la competencia.
-* -Chef y meseros del negocio: Mejorar y optimizar el modus operandi del establecimiento ahorrando tiempo y dinero.
-* -Secretaría de industria y comercio: Hacer las empresas más productivas y con manejos eficientes de la información.
+* Propietarios del negocio: Generar un impacto positivo en el mercado, distinguiéndose entre la competencia.
+* Chef y meseros del negocio: Mejorar y optimizar el modus operandi del establecimiento ahorrando tiempo y dinero.
+* Secretaría de industria y comercio: Hacer las empresas más productivas y con manejos eficientes de la información.
+
+# 4: Visión general del producto.
+
+## 4.1. Perspectiva del producto: 
+
+## 4.3. Suposiciones y dependencias: 
+
+Para efectos de materialización de la idea de la carta virtual, se supone que el cliente está interesado en realizar una inversión tanto en infraestructura tecnológica, como en el software, esto teniendo en cuenta lo detallado en el punto 1.5 de este documento. 
+
+Para lograr el éxito de este proyecto, no existen dependencias externas al programa, exceptuando la envergadura del internet para el buen funcionamiento.
+
 
 
 
