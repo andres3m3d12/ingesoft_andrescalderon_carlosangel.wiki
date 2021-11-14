@@ -18,7 +18,7 @@ Administrador (Humano)
 3.	El administrador modifica mesas existentes
 4.	El administrador elimina mesas existentes
 
-<img src="https://i.ibb.co/9Nr0MPn/CU-1.jpg" alt="CU - 1" border="1">
+<img src="https://i.ibb.co/9Nr0MPn/CU-1.jpg" alt="CU - 1" style="border: 1px solid #000; border-radius: 1em;">
 
 
 ## Caso de uso #2 – CU2
