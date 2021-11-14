@@ -59,6 +59,20 @@ Para el funcionamiento del aplicativo es necesario evaluar la infraestructura co
 
 #  3. Descripciones de la parte interesada y del usuario
 
+## 3.1 Datos demográficos del mercado:
+
+El nicho de mercado se encuentran claramente definido por establecimientos que tengan gran afluencia de consumidores.
+
+¿Cuál es la reputación de su organización en estos mercados?
+La reputación es positiva y cada día los establecimientos quieren digitalizar la toma de pedidos. 
+¿Cómo le gustaría que fuese esta reputación?
+La reputación de cualquier organización debe ser implacable. Es la carta de presentación ante otros posibles clientes.
+
+## 3.2 Resumen de la parte interesada:
+
+* -Propietarios del negocio: Generar un impacto positivo en el mercado, distinguiéndose entre la competencia.
+* -Chef y meseros del negocio: Mejorar y optimizar el modus operandi del establecimiento ahorrando tiempo y dinero.
+* -Secretaría de industria y comercio: Hacer las empresas más productivas y con manejos eficientes de la información.
 
 
 
