@@ -95,9 +95,9 @@ Para efectos de materialización de la idea de la carta virtual, se supone que e
 
 Para lograr el éxito de este proyecto, no existen dependencias externas al programa, exceptuando la envergadura del internet para el buen funcionamiento.
 
-#  5. Características del producto
+#  5. Características del producto.
 
-#  6. Restricciones:
+#  6. Restricciones.
 
 El desarrollo de la aplicación no tendrá ningún tipo de limitación de hardware. No obstante, estas limitaciones de hardware se pueden ver reflejadas en el momento de la implementación, ya que el cliente debe suministrar todos los dispositivos para realizar el montaje y dejar en funcionamiento la aplicación. 
 No se tendrán interfaces con otro software y se implementará el sistema con un segundo idioma (inglés), para los extranjeros que hagan uso del aplicativo. 
@@ -110,8 +110,19 @@ Se debe considerar el aseguramiento de los dispositivos en las mesas con guayas 
  * Capacidad de prueba: El testing del aplicativo se realizará de manera exhaustiva, con objeto de minimizar los errores en el sistema cuando se encuentre en producción.  
  * Mantenibilidad: El software se podrá modificar en un futuro.
 
+#  8. Precedencia y prioridad.
 
+* Cronograma
+* Características
+* Calidad
+* Personal
+* Costos
 
+#  9. Otros requisitos del producto.
+
+## 4.2. Requerimientos de seguridad
+Los dispositivos que se establecerán en cada mesa, tienen un riesgo alto de ser hurtados por los clientes del establecimiento. Es por ello que se debe contar con un esquema de seguridad como cámaras de vigilancia, guayas para atar las tablets a las mesas, alarmas, entre otros.
+Posibles daños a los dispositivos ya que estos se encontrarán instalados en las mesas, y los clientes pueden fácilmente dejar caer algún producto que esté consumiendo. Para esto es necesario proteger los dispositivos con una cubierta anti fluidos.
 
 
 
