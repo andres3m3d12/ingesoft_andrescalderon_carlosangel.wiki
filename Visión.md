@@ -29,7 +29,35 @@ Limitaciones
 * Caso de uso: Un caso de uso es la descripción de una acción o actividad. Un diagrama de caso de uso es una descripción de las actividades que deberá realizar alguien o algo para llevar a cabo algún proceso. Los personajes o entidades que participarán en un diagrama de caso de uso se denominan actores.
 * Firebase: Firebase se trata de una plataforma móvil creada por Google, cuya principal función es desarrollar y facilitar la creación de apps de elevada calidad de una forma rápida, con el fin de que se pueda aumentar la base de usuarios y ganar más dinero.
 
+## 1.4 Visión general:
 
+El sistema estará enfocado en trabajar con gran solidez y adaptando los cambios que sean necesarios para cumplir con los objetivos y expectativas de nuestros clientes. Para mitigar el traumatismo de implementación y adaptación del personal al nuevo esquema de trabajo, se planearán pruebas pilotos y simulacros que solidifiquen el manejo adecuado del sistema y que salga a producción con una mayor solvencia.
+
+#  2. Posicionamiento:
+
+## 2.1 Oportunidad de negocio:
+
+El mercado de restaurantes, bares, café-bar con problemáticas de atención al cliente y el sistema actual de la toma de pedidos es bastante amplia, con lo cual se puede concluir que existe una gran demanda a cubrir. En la industria de restaurantes, bares y/o cafés bar, se ha identificado la oportunidad de mejorar la dinámica del negocio, potencializando sus operaciones y haciendo la empresa mucho más eficiente en lo que respecta su operatividad y acentuación de la información para posteriormente ser utilizada para datos estadísticos y demás. Pero más allá de eso, el punto central que se ha identificado y que se intenta resolver, es mejorar la atención hacia nuestros clientes, ahorrando tiempo en la toma y selección de sus pedidos, y haciendo de esto una experiencia agradable para nuestro usuario.
+
+En la actualidad existen varias aplicaciones que permiten la toma de pedidos y digitalizar el menú, no obstante, según lo investigado, no se ha evidenciado una implementación de infraestructura tecnológica por cada mesa; es decir, al poner una Tablet por cada mesa, el negocio estará conectado en su totalidad y cada cliente podrá hacer su pedido de manera independiente. Además de la carta digital, los administradores del negocio podrán subir videos enseñando algo sobre el producto que van a consumir, por ejemplo datos históricos o algún hito trascendental como valores agregados lo cual será un atractivo y generará aún más interacción con nuestros usuarios y sus productos.
+
+El producto encaja en las tendencias ya que, como bien sabemos, la pandemia surgida en el año 2020 ha dado un vuelco a la atención brindada por estos negocios de contacto como restaurantes, bares y demás, por lo que ha surgido la necesidad de evitar al máximo el contacto físico. 
+
+## 2.2 Declaración de problema:
+
+El nicho de mercado identificado posee necesidades que en ocasiones se caracterizan por ser triviales o no se les da la importancia que se debería. Para aterrizar estos problemas ya sean administrativos, operativos, financieros, entre otros, se debe tomar un contexto amplio de la manera en que está operando la empresa y en qué está centrando sus esfuerzos.
+
+Es de nuestro conocimiento las problemáticas que existe en establecimientos muy amplios y con gran afluencia y concurrencia de personas; los meseros en ocasiones no recuerdan a quiénes han atendido y a quienes no, ocasionando descontrol a la hora de tomar los pedidos. Por parte del cliente, existe la molestia de que falta atención y algunas veces optan por irse del lugar justamente porque no hay quién los atienda. 
+
+Continuando con las evaluaciones internas de dichos establecimientos, algunos continúan tomando los pedidos en un post-it, y además, llevando los controles de ventas y de costos de manera manual, por lo que al final del periodo no existe con certeza los productos que se han vendido, los productos que más han consumido los clientes en un periodo determinado, y asimismo los ingredientes utilizados. Lo antedicho suele generar reprocesos y desgaste al interior del establecimiento; asimismo, un déficit en la evaluación de pérdidas y ganancias. 
+
+¿Cómo se puede registrar un pedido que el mesero dejó caer porque tropezó y cayó?
+
+Si el negocio no tiene forma de registrar estos gastos no operacionales, afectando directamente los ingredientes desperdiciados y las pérdidas que ello representa, entonces la empresa no tendrá clarificación en su información. 
+ 
+Para el funcionamiento del aplicativo es necesario evaluar la infraestructura con la que cuenta nuestro cliente. Como primera medida el rendimiento del internet y por otro lado la adaptación para los dispositivos o tablets que se utilizarían para que el consumidor pueda realizar el pedido desde su mesa. A esto se le debe adicionar las condiciones de seguridad que tiene el establecimiento, puesto que las tablets podrían ser hurtadas o incluso dañadas en el propio establecimiento. Para esto se definirán esquemas de seguridad lo más robustos posibles para determinar, prever y prevenir estos huecos.
+
+#  3. Descripciones de la parte interesada y del usuario
 
 
 
