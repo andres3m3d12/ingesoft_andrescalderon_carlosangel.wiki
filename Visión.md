@@ -76,13 +76,39 @@ La reputación de cualquier organización debe ser implacable. Es la carta de pr
 
 # 4: Visión general del producto.
 
-## 4.1. Perspectiva del producto: 
+## 4.1. Perspectiva del producto:
 
-## 4.3. Suposiciones y dependencias: 
+La idea de este producto se origina con la identificación de problemáticas en establecimientos que requieren toma de pedidos y despachos. Desde las confusiones a la hora de recepcionar un pedido de un cliente, hasta la falta de estadísticas de productos vendidos en periodos determinados, han generado e impulsado la idea de implementar un modelo que ayude y contribuya en un mejor manejo de esta información.
+Algunos productos con estas funciones ya se encuentran funcionando en algunos establecimientos de países como España, Uruguay, pero no se tiene conocimiento de que esto se encuentre implementado en Colombia. Además, el modelo de implementación es diferente a lo existente, esto, ya que lo que se pretende es tener en cada mesa un dispositivo desde el cual se pueda realizar el pedido.
+
+## 4.2. Resumen de capacidades: 
+
+A continuación se detallarán las principales características del producto:
+
+•	Trabajo online, interconectado con todas las mesas del establecimiento así como también la parte administrativa.
+•	Uso de últimas tendencias en tecnología para generar gran impacto y lograr distinguir de la competencia.
+•	Total autonomía por parte del usuario para actualizar su información de la manera que lo requiera. (cambiando diseños, tipo de letra, colores, etc…). 
+
+## 4.2. Suposiciones y dependencias: 
 
 Para efectos de materialización de la idea de la carta virtual, se supone que el cliente está interesado en realizar una inversión tanto en infraestructura tecnológica, como en el software, esto teniendo en cuenta lo detallado en el punto 1.5 de este documento. 
 
 Para lograr el éxito de este proyecto, no existen dependencias externas al programa, exceptuando la envergadura del internet para el buen funcionamiento.
+
+#  5. Características del producto
+
+#  6. Restricciones:
+
+El desarrollo de la aplicación no tendrá ningún tipo de limitación de hardware. No obstante, estas limitaciones de hardware se pueden ver reflejadas en el momento de la implementación, ya que el cliente debe suministrar todos los dispositivos para realizar el montaje y dejar en funcionamiento la aplicación. 
+No se tendrán interfaces con otro software y se implementará el sistema con un segundo idioma (inglés), para los extranjeros que hagan uso del aplicativo. 
+Se debe considerar el aseguramiento de los dispositivos en las mesas con guayas u otros sistemas ya que podrían ser fácilmente hurtados. También sería de utilidad la implementación de cámaras de seguridad o celadores que estén atentos a los dispositivos.
+
+#  7. Rangos de calidad:
+
+ * Disponibilidad: Se debe garantizar la conexión y acceso al servidor ya que de lo contrario los clientes podrían experimentar caídas del aplicativo y por ende inconvenientes al tomar el pedido. Para esto, el establecimiento debe evaluar sus recursos de internet, y se recomienda tener como mínimo, dos canales de internet, como plan de contingencia.
+ * Usabilidad: Las interfaces del software están basadas bajo un concepto de minimalismo, en el cual asegure un fácil manejo para el cliente. 
+ * Capacidad de prueba: El testing del aplicativo se realizará de manera exhaustiva, con objeto de minimizar los errores en el sistema cuando se encuentre en producción.  
+ * Mantenibilidad: El software se podrá modificar en un futuro.
 
 
 
