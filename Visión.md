@@ -120,9 +120,20 @@ Se debe considerar el aseguramiento de los dispositivos en las mesas con guayas 
 
 #  9. Otros requisitos del producto.
 
-## 4.2. Requerimientos de seguridad
+## 9.1. Requisitos de seguridad:
 Los dispositivos que se establecerán en cada mesa, tienen un riesgo alto de ser hurtados por los clientes del establecimiento. Es por ello que se debe contar con un esquema de seguridad como cámaras de vigilancia, guayas para atar las tablets a las mesas, alarmas, entre otros.
 Posibles daños a los dispositivos ya que estos se encontrarán instalados en las mesas, y los clientes pueden fácilmente dejar caer algún producto que esté consumiendo. Para esto es necesario proteger los dispositivos con una cubierta anti fluidos.
+
+## 9.2. Requisitos de entorno:
+
+El software se encuentra en un entorno centralizado, donde todos los dispositivos estarán conectados entre sí por medio de la red (pública o privada) del establecimiento. Como requisitos principales se encuentra que el establecimiento cuente con una conexión de red estable y de muy buena capacidad, con el fin de poder soportar las conexiones simultáneas de los dispositivos. 
+
+Dichos dispositivos se encontrarán a una distancia significativa teniendo en cuenta la distancia en que se encuentren las mesas y la parte administrativa o de cocina. Estos datos son generados todos desde el mismo establecimiento sin excepción alguna. Además, no es necesario combinar datos de varias ubicaciones externas.
+
+Las interrupciones de conexión al sistema son altamente críticas y no se podrían tolerar, ya que esto afectaría en gran medida la operatividad del establecimiento. Al identificar esto, se tendrían que tomar medidas inmediatas para mitigar los problemas presentados.
+
+Existen controles de seguridad que la empresa debe tomar una vez implementado el proyecto. Como primera medida se encuentra la seguridad del hardware o dispositivos puestos en las mesas, contar con sistemas de guayas u objetos que impidan el hurto de dichos dispositivos. Seguidamente, se debe controlar la aplicación para que las personas no realicen otras actividades distintas a la de realizar un pedido desde la aplicación. 
+
 
 
 
