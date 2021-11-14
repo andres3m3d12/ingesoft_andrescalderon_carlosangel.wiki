@@ -18,7 +18,7 @@ Administrador (Humano)
 3.	El administrador modifica mesas existentes
 4.	El administrador elimina mesas existentes
 
-<img src="https://i.ibb.co/9Nr0MPn/Whats-App-Image-2021-11-14-at-10-23-18-AM-1.jpg" alt="Whats-App-Image-2021-11-14-at-10-23-18-AM-1" border="0">
+<img src="https://i.ibb.co/9Nr0MPn/CU-1.jpg" alt="CU - 1" border="0">
 
 
 ## Caso de uso #2 – CU2
@@ -34,6 +34,7 @@ Ninguna
 Administración de Productos
 ### Actores
 Administrador (Humano)
+
 ### Flujo de Eventos
 1.	El administrador busca los productos
 2.	El administrador agrega productos nuevos
@@ -41,6 +42,30 @@ Administrador (Humano)
 4.	El administrador elimina productos existentes
 5.	El administrador puede modificar imágenes de productos
 
-<img src="https://i.ibb.co/2vqLTgB/Whats-App-Image-2021-11-14-at-10-23-18-AM-2.jpg" alt="Whats-App-Image-2021-11-14-at-10-23-18-AM-2" border="0">
+<img src="https://i.ibb.co/2vqLTgB/CU-2.jpg" alt="CU - 2" border="0">
 
 
+## Caso de uso #3 – CU3
+### Autor
+Carlos Daniel Ángel Castaño
+### Propósito
+Describir el proceso de realización de pedidos mediante el uso de un carrito de compra.
+### Prioridad
+Alta
+### Precondiciones
+Mesas y Productos deben estar previamente creados
+### Post condiciones
+Se realiza pedido
+### Actores
+Cliente (Humano)
+
+### Flujo de Eventos
+1.	El cliente Buscar los productos
+2.	El cliente Agrega productos al carrito
+3.	El cliente Modifica productos
+4.	El cliente realiza el pedido
+5.	El cliente consulta el pedido
+6.	El cliente cancela el pedido
+
+
+<img src="https://i.ibb.co/f4J2hth/CU-3.jpg" alt="CU - 3" border="0">
