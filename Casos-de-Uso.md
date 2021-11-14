@@ -1,4 +1,6 @@
-## Caso de uso #1 - CU1
+# 4. Casos de Uso
+
+## 4.1 Caso de uso #1 - CU1
 ### Autor
 Carlos Daniel Angel Castaño
 ### Propósito
@@ -21,7 +23,7 @@ Administrador (Humano)
 <img src="https://i.ibb.co/9Nr0MPn/CU-1.jpg" alt="CU - 1" border="1">
 
 
-## Caso de uso #2 – CU2
+## 4.2 Caso de uso #2 – CU2
 ### Autor
 Carlos Daniel Angel Castaño
 ### Propósito
@@ -45,7 +47,7 @@ Administrador (Humano)
 <img src="https://i.ibb.co/2vqLTgB/CU-2.jpg" alt="CU - 2" border="1">
 
 
-## Caso de uso #3 – CU3
+## 4.3 Caso de uso #3 – CU3
 ### Autor
 Carlos Daniel Ángel Castaño
 ### Propósito
@@ -70,7 +72,7 @@ Cliente (Humano)
 <img src="https://i.ibb.co/f4J2hth/CU-3.jpg" alt="CU - 3" border="1">
 
 
-## Caso de uso #4 – CU4
+## 4.4 Caso de uso #4 – CU4
 ### Autor
 Carlos Daniel Ángel Castaño
 ### Propósito
