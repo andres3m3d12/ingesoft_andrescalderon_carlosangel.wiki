@@ -1,5 +1,5 @@
-# Diseño de Software
+# 5 Diseño de Software
 
-## 6.1 Modelo de datos
-## 6.2 Diagramas de secuencia
-## 6.3 Diagrama de clases
+## 5.1 Modelo de datos
+## 5.2 Diagramas de secuencia
+## 5.3 Diagrama de clases
