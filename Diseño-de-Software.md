@@ -26,4 +26,17 @@
 
 <img src="https://i.ibb.co/hWtxs0b/DS-1.jpg" alt="DS-1" border="0">
 
+### 5.2.2 DS-2 Login
+
+**Cliente**
+<br/>&nbsp;&nbsp;&nbsp;
+2. Envía datos
+
+**Sistema**
+1. Muestra Formulario
+3. Valida datos
+4. Envía respuesta
+
+<img src="https://i.ibb.co/8XCRtX5/DS-2.jpg" alt="DS-2" border="0">
+
 ## 5.3 Diagrama de clases
