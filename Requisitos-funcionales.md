@@ -33,21 +33,21 @@ Alta
 ### 3.2.1 Identificador:
 RF-01
 
-### 3.1.2 Descripción:
+### 3.2.2 Descripción:
 Registrar la información de una mesa nueva.
 
-### 3.1.3 Entradas
+### 3.2.3 Entradas
 
 * Código: Código único de la mesa. Obligatorio. Campo numérico.
 * Descripción: Descripción de la mesa. Campo texto.
 * Ubicación: Ubicación de la mesa en el establecimiento. Campo texto.
 
-### 3.1.4 Salidas
+### 3.2.4 Salidas
 * Mensaje tipo alerta indicando que la mesa se ha agregado con éxito.
 * Mensaje tipo alerta indicando que falta información por suministrar.
 
-### 3.1.5 Prioridad:
+### 3.2.5 Prioridad:
 Alta
 
-### 3.1.6 Casos de uso relacionados:
+### 3.2.6 Casos de uso relacionados:
 * CU-08
