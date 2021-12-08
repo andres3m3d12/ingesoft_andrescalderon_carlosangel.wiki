@@ -2,6 +2,37 @@
 
 ## 5.1 Modelo de datos
 
+### 5.1.1 Ingredientes
+* codigo
+* nombre
+* unidad_medida
+
+### 5.1.2 Recetas
+* id
+* cantidad
+* ingrediente
+* producto
+
+### 5.1.3 Productos
+* codigo
+* nombre
+* descripcion
+* imagen
+* precio
+
+### 5.1.4 Pedidos
+* codigo
+* comentario
+
+### 5.1.5 Mesas
+* codigo
+* ubicacion
+* descripcion
+
+### 5.1.6 Modelo
+
+<img src="https://i.ibb.co/fF0Lnww/MER.png" alt="MER" border="0">
+
 ## 5.2 Diagramas de secuencia
 ### 5.2.1 DS-1 Carrito de compras
 
