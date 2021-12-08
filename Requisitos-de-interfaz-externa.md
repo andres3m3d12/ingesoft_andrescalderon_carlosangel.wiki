@@ -1,0 +1,1 @@
+# 6. Requisitos de interfaz externa
