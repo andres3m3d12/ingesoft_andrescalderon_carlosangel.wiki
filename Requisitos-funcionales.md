@@ -31,7 +31,7 @@ Alta
 ## 3.2 RF-02
 
 ### 3.2.1 Identificador:
-RF-01
+RF-02
 
 ### 3.2.2 Descripción:
 Registrar la información de una mesa nueva.
@@ -51,3 +51,25 @@ Alta
 
 ### 3.2.6 Casos de uso relacionados:
 * CU-08
+
+
+## 3.3 RF-03
+
+### 3.3.1 Identificador:
+RF-03
+
+### 3.3.2 Descripción:
+Consultar pedidos pendientes y despachados.
+
+### 3.3.3 Entradas
+
+* Sin entradas
+
+### 3.3.4 Salidas
+* Lista de pedidos pendientes y despachados con la respectiva mesa. Se mostrará: (código del pedido, productos del pedido, precios, mesa).
+
+### 3.3.5 Prioridad:
+Alta
+
+### 3.3.6 Casos de uso relacionados:
+* CU-04
