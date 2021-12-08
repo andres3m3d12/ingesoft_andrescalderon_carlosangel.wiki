@@ -2,29 +2,29 @@
 
 ## 5.1 Modelo de datos
 
-### 5.1.1 Ingredientes
+### 5.1.1 E1 - Ingredientes
 * codigo
 * nombre
 * unidad_medida
 
-### 5.1.2 Recetas
+### 5.1.2 E2 - Recetas
 * id
 * cantidad
 * ingrediente
 * producto
 
-### 5.1.3 Productos
+### 5.1.3 E3 - Productos
 * codigo
 * nombre
 * descripcion
 * imagen
 * precio
 
-### 5.1.4 Pedidos
+### 5.1.4 E4 - Pedidos
 * codigo
 * comentario
 
-### 5.1.5 Mesas
+### 5.1.5 E5 - Mesas
 * codigo
 * ubicacion
 * descripcion
